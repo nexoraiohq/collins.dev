@@ -24,10 +24,6 @@ function ProjectCard({
   flip: boolean
   onView: () => void
 }) {
-  const preview = project.preview === 'nexora' ? 'nexora' : 'barbershop'
-  const url = preview === 'nexora' ? 'nexoraio.vercel.app' : 'states-barbershop.vercel.app'
-  const dims = { w: 1440, h: 810 }
-
   return (
     <article className={`project${flip ? ' project--flip' : ''}`} data-reveal>
       <div className="project__body">
@@ -53,12 +49,12 @@ function ProjectCard({
       </div>
 
       <div className="project__media">
-        <BrowserBar url={url} />
+        <BrowserBar url={project.linkLabel} />
         <img
           className="project__img"
-          src={`images/project-${preview}.jpg`}
-          width={dims.w}
-          height={dims.h}
+          src={project.image}
+          width={project.imageWidth}
+          height={project.imageHeight}
           alt={`${project.title} website preview`}
           loading="lazy"
           onLoad={(event) => event.currentTarget.classList.add('is-loaded')}
@@ -174,7 +170,7 @@ export function Projects() {
         eyebrow="Portfolio"
         index="01"
         title="Selected Work"
-        sub="Two builds in detail: what the business needed, what I shipped, and what changed for them."
+        sub="Three builds in detail: what the business needed, what I shipped, and what changed for them."
       >
         <div className="projects">
           {projects.map((project, index) => (
