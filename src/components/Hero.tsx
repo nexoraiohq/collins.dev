@@ -5,7 +5,8 @@ export function Hero() {
     <section className="hero">
       <div className="container hero__intro">
         <h1 className="hero__title" data-reveal>
-          <span>I build fast, modern</span> <span>websites and web apps that win customers</span>
+          <span>I build fast, modern</span> <span>websites and web apps</span>{" "}
+          <span>that win customers</span>
         </h1>
 
         <div className="hero__meta" data-reveal>
@@ -15,12 +16,13 @@ export function Hero() {
             into a booking or a payment.
           </p>
 
-          <a className="hero__link" href="#contact">
-            Start a project
-            <ArrowRight />
-          </a>
-
-          <p className="hero__price">Websites from KES 35,000 · Web apps from KES 350,000</p>
+          <div className="hero__actions">
+            <a className="hero__link" href="#contact">
+              Start a project
+              <ArrowRight />
+            </a>
+            <p className="hero__price">Websites from KES 35,000 · Web apps from KES 350,000</p>
+          </div>
         </div>
       </div>
 

@@ -1114,3 +1114,19 @@ html[data-motion='on'] .hero > *:nth-child(2) {
   font-size: 0.88rem;
   line-height: 1.65;
 }
+
+/* Hero: cap the headline width so it never sprawls across the container */
+.hero__title {
+  max-width: 24ch;
+}
+
+.hero__actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.hero__actions .hero__price {
+  margin-top: 0;
+}
