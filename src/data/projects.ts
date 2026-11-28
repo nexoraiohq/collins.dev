@@ -58,8 +58,8 @@ export const projects: Project[] = [
       'A CRM for small businesses: capture every inquiry, follow up before it goes cold, and see what the week actually produced. Built end to end with Next.js, TypeScript and Firebase.',
     tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Firebase Auth', 'Cloud Firestore'],
     image: 'images/project-inquiry.png',
-    imageWidth: 600,
-    imageHeight: 338,
+    imageWidth: 590,
+    imageHeight: 332,
     linkLabel: 'inuiry-desk.vercel.app',
     href: 'https://inuiry-desk.vercel.app',
     overview:
