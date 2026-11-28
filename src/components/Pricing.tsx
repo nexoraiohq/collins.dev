@@ -1,4 +1,4 @@
-import { pricing, type PricingTier } from '../data/pricing'
+import { pricing, pricingExtras, type PricingTier } from '../data/pricing'
 import { Section } from './ui/Section'
 import { Button } from './ui/Button'
 import { Check } from './ui/icons'
@@ -47,6 +47,11 @@ export function Pricing({ onSelect }: Props) {
             </div>
           </article>
         ))}
+      </div>
+
+      <div className="pricing__extras" data-reveal>
+        <p>{pricingExtras.line}</p>
+        <p>{pricingExtras.terms}</p>
       </div>
 
       <p className="pricing__note">

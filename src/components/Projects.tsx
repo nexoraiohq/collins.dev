@@ -37,6 +37,7 @@ function ProjectCard({
         </div>
         <h3 className="project__title">{project.title}</h3>
         <p className="project__desc">{project.description}</p>
+        <p className="project__outcome">{project.outcome}</p>
         <div className="project__tags">
           {project.tags.map((tag) => (
             <span className="chip" key={tag}>
@@ -46,7 +47,7 @@ function ProjectCard({
         </div>
         <div className="project__actions">
           <Button variant="outline" arrow onClick={onView}>
-            View Project
+            Read the case study
           </Button>
         </div>
       </div>
@@ -63,49 +64,6 @@ function ProjectCard({
           onLoad={(event) => event.currentTarget.classList.add('is-loaded')}
           onError={(event) => event.currentTarget.classList.add('is-loaded')}
         />
-      </div>
-    </article>
-  )
-}
-
-function ComingSoonCard({ project }: { project: Project }) {
-  return (
-    <article className="project" data-reveal>
-      <div className="project__body">
-        <div className="project__meta">
-          <span className="project__index">{project.index}</span>
-          <span className="project__category">{project.category}</span>
-        </div>
-        <h3 className="project__title">{project.title}</h3>
-        <p className="project__desc">{project.description}</p>
-        <div className="project__tags">
-          {project.tags.map((tag) => (
-            <span className="chip" key={tag}>
-              {tag}
-            </span>
-          ))}
-        </div>
-        <div className="project__actions">
-          <Button href="#contact" variant="outline" arrow>
-            Start a Project
-          </Button>
-        </div>
-      </div>
-
-      <div className="project-soon">
-        <span className="project-soon__plus" aria-hidden="true">
-          +
-        </span>
-        <p className="project-soon__label">In development</p>
-        <h4 className="project-soon__title">React &amp; TypeScript builds</h4>
-        <p className="project-soon__text">
-          New projects are being built now. Working together? This space could feature yours.
-        </p>
-        <div className="project-soon__tags">
-          <span className="chip">React</span>
-          <span className="chip">TypeScript</span>
-          <span className="chip">Client work</span>
-        </div>
       </div>
     </article>
   )
@@ -138,6 +96,12 @@ function ProjectDialog({
                 {project.title}
               </h3>
               <p className="project-dialog__overview">{project.overview}</p>
+
+              <p className="label project-dialog__label">The brief</p>
+              <p className="project-dialog__overview">{project.challenge}</p>
+
+              <p className="label project-dialog__label">What changed</p>
+              <p className="project-dialog__overview">{project.outcome}</p>
             </div>
 
             <div className="project-dialog__side">
@@ -154,6 +118,9 @@ function ProjectDialog({
                   </ul>
                 </>
               )}
+
+              <p className="label project-dialog__label">Scope</p>
+              <p className="project-dialog__scope">{project.scope}</p>
 
               <p className="label project-dialog__label">Stack</p>
               <div className="project-dialog__tags">
@@ -207,21 +174,17 @@ export function Projects() {
         eyebrow="Portfolio"
         index="01"
         title="Selected Work"
-        sub="A selection of websites, interfaces and digital products I've designed and developed."
+        sub="Two builds in detail: what the business needed, what I shipped, and what changed for them."
       >
         <div className="projects">
-          {projects.map((project, index) =>
-            project.preview === 'soon' ? (
-              <ComingSoonCard key={project.id} project={project} />
-            ) : (
-              <ProjectCard
-                key={project.id}
-                project={project}
-                flip={index % 2 === 1}
-                onView={() => openProject(project)}
-              />
-            ),
-          )}
+          {projects.map((project, index) => (
+            <ProjectCard
+              key={project.id}
+              project={project}
+              flip={index % 2 === 1}
+              onView={() => openProject(project)}
+            />
+          ))}
         </div>
       </Section>
 

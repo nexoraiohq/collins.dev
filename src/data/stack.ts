@@ -36,25 +36,26 @@ export const heroStack = [
 export const whyChoose = [
   {
     number: '01',
-    title: 'Fast turnaround',
+    title: 'Fixed scope, fixed price',
     description:
-      'I keep projects focused and streamlined so you can get online without unnecessary delays.',
+      'You get a written scope and a fixed quote before work starts, so the price you agree is the price you pay.',
   },
   {
     number: '02',
-    title: 'Mobile-first',
+    title: 'Built for a phone first',
     description:
-      'Your website is designed to work properly across phones, tablets and desktops.',
+      'Most of your visitors arrive on a phone with a weak connection. Everything is designed and tested for that first.',
   },
   {
     number: '03',
-    title: 'Modern frontend',
-    description: 'Clean, maintainable frontend code using modern web technologies.',
+    title: 'You own everything',
+    description:
+      'Domain, hosting, accounts and the code repository are in your name at handover. No lock-in, nothing held hostage.',
   },
   {
     number: '04',
-    title: 'Business-focused',
+    title: 'Support after launch',
     description:
-      "The goal isn't simply to make something beautiful. Your website needs to help people understand your business and take action.",
+      'Launch is the start, not the end. A monthly care plan keeps the site updated, backed up and slowly improving.',
   },
 ]

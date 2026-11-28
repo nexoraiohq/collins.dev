@@ -1,6 +1,6 @@
 import { Section } from './ui/Section'
 
-const focusAreas = ['Frontend development', 'UI/UX', 'React', 'TypeScript', 'Web performance']
+const focusAreas = ['Business websites', 'Booking systems', 'React & TypeScript', 'UI/UX', 'Performance']
 
 export function About() {
   return (
@@ -9,21 +9,23 @@ export function About() {
         <div data-reveal>
           <div className="about__text">
             <p>
-              I&apos;m a self-taught frontend developer from Kisii, Kenya focused on building modern,
-              responsive websites and digital experiences.
+              I&apos;m a self-taught developer in Kisii, Kenya. I build websites and web apps for
+              businesses here and abroad — the kind that get found, get trusted and get paid.
             </p>
             <p>
-              I started with HTML and CSS and have grown into modern frontend development with
-              JavaScript, React and TypeScript.
+              I started with HTML and CSS and moved into React and TypeScript. That now covers
+              everything from a one-page launch to a booking system with logins, a database and
+              M-Pesa payments.
             </p>
             <p>
-              I care about the details that make a website feel professional — typography, spacing,
-              responsiveness, performance and a clear user experience.
+              I care about the parts that decide whether a website earns its keep: how fast it loads
+              on a phone with a weak connection, whether the copy reads clearly, and whether the next
+              step is obvious.
             </p>
           </div>
 
           <div className="about__focus">
-            <p className="label">Currently focused on</p>
+            <p className="label">Currently working on</p>
             <ul className="about__focus-list">
               {focusAreas.map((area) => (
                 <li className="chip" key={area}>
@@ -45,11 +47,11 @@ export function About() {
             </div>
             <div className="about-card__row">
               <dt>Working with</dt>
-              <dd>Clients worldwide</dd>
+              <dd>Clients in Kenya &amp; abroad</dd>
             </div>
             <div className="about-card__row">
               <dt>Focus</dt>
-              <dd>Frontend &amp; UI</dd>
+              <dd>Websites &amp; web apps</dd>
             </div>
             <div className="about-card__row">
               <dt>Status</dt>

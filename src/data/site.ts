@@ -5,17 +5,18 @@ export type NavLink = {
 
 export const site = {
   name: 'Collins Maiko',
-  role: 'Frontend Developer',
-  heroEyebrow: 'Frontend Developer · Kisii, Kenya',
+  role: 'Web Developer',
+  heroEyebrow: 'Web developer · Kisii, Kenya · working worldwide',
   announcement: {
-    full: 'Available for new website projects · Fast turnaround',
-    short: 'Available for new projects',
+    full: 'Open for projects · Websites from KES 35,000',
+    short: 'Open for projects',
     cta: 'Start a project',
     href: '#contact',
   },
   nav: [
     { label: 'Work', href: '#work' },
     { label: 'Services', href: '#services' },
+    { label: 'Pricing', href: '#pricing' },
     { label: 'Process', href: '#process' },
     { label: 'About', href: '#about' },
     { label: 'FAQ', href: '#faq' },

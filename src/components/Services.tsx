@@ -15,8 +15,8 @@ export function Services() {
       id="services"
       eyebrow="Services"
       index="02"
-      title="Websites built for business"
-      sub="Clear scope, clear deliverables — choose the option that matches what you are trying to ship."
+      title="Websites and web apps built for business"
+      sub="Clear scope, fixed quotes, and deliverables you can hold me to."
     >
       <div className="services__grid" data-reveal-group>
         {services.map((service) => {

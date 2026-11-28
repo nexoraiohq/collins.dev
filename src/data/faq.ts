@@ -5,37 +5,48 @@ export type FaqItem = {
 
 export const faq: FaqItem[] = [
   {
-    question: 'How long does a website take?',
+    question: 'How much does a website cost?',
     answer:
-      'Most small websites can be completed within a few days depending on the scope, content and feedback.',
+      'A one-page site starts at KES 35,000, a multi-page business website at KES 90,000, and booking systems or web apps at KES 180,000–350,000+. The published prices are starting points: you get a written scope and a fixed quote after a short call, before any work begins.',
   },
   {
-    question: 'Do you work with businesses outside Kenya?',
-    answer: 'Yes. I can work with clients remotely regardless of location.',
+    question: 'How do payments work?',
+    answer:
+      '50% to start, 30% when you review the staging site, and 20% on launch. M-Pesa or bank transfer, with an invoice and receipt for each payment. No full upfront payment.',
+  },
+  {
+    question: 'How long does a project take?',
+    answer:
+      'A one-page site is usually live in about a week. A multi-page business website takes two to three weeks. A web app or booking system is typically four to eight weeks depending on scope.',
+  },
+  {
+    question: 'Do you build web apps, not just websites?',
+    answer:
+      'Yes. Booking systems, customer portals and admin dashboards with logins, user roles, a database, M-Pesa payments and SMS or email notifications. React and TypeScript on the frontend, deployed on Vercel with a managed database.',
   },
   {
     question: 'Do I need to provide the content?',
     answer:
-      'You can provide your own text and images, or I can help structure the content required for the website.',
+      'You can send your own text and photos, or I structure the pages and write the copy from a short interview. Most clients prefer the second option — it is included in the Business and Product packages.',
   },
   {
-    question: 'Can you redesign my existing website?',
+    question: 'Do you work with clients outside Kenya?',
     answer:
-      'Yes. I can redesign an outdated website while improving its responsiveness, usability and visual presentation.',
+      'Yes. I work remotely with clients anywhere, and quote in KES or USD. Calls are on WhatsApp, Google Meet or Zoom, and the staging site is shared so you always see progress.',
   },
   {
-    question: 'Do you provide hosting?',
+    question: 'Who owns the website and the hosting?',
     answer:
-      'I can deploy the website and help you get it online. Hosting and domain costs depend on the setup.',
+      'You do. The domain, hosting and all accounts are created in your name, and you get the code repository at handover. There is no lock-in and nothing is held hostage.',
   },
   {
-    question: 'Can I request changes?',
+    question: 'Do you provide support after launch?',
     answer:
-      'Yes. Each project includes a defined revision period based on the package and project scope.',
+      'Every project includes 30 days of fixes after launch. After that, the care plan is KES 5,000 a month for hosting management, backups, updates and small changes — cancel anytime.',
   },
   {
-    question: 'Can you add WhatsApp?',
+    question: 'Can you add WhatsApp or M-Pesa?',
     answer:
-      'Yes. WhatsApp contact and booking functionality can be integrated into your website.',
+      'Yes. WhatsApp booking and enquiry flows are standard. M-Pesa STK push, card payments and automated SMS confirmations are available in the Product package.',
   },
 ]

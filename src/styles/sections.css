@@ -1073,3 +1073,44 @@ html[data-motion='on'] .hero > *:nth-child(2) {
 .contact__whatsapp:hover svg {
   transform: translateX(4px);
 }
+
+/* --- 2026 sales pass: price anchor, case-study outcome, pricing extras --- */
+
+.hero__price {
+  margin-top: 14px;
+  color: var(--ink-3);
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+.project__outcome {
+  max-width: 44ch;
+  margin-top: 14px;
+  padding-left: 14px;
+  border-left: 2px solid var(--accent);
+  color: var(--ink);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  opacity: 0.88;
+}
+
+.project-dialog__scope {
+  color: var(--ink-2);
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+.pricing__extras {
+  display: grid;
+  gap: 8px;
+  max-width: 78ch;
+  margin-top: 28px;
+  padding-top: 24px;
+  border-top: 1px solid var(--section-line);
+}
+
+.pricing__extras p {
+  color: var(--ink-2);
+  font-size: 0.88rem;
+  line-height: 1.65;
+}

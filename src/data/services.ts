@@ -12,31 +12,31 @@ export const services: Service[] = [
     icon: 'business',
     title: 'Business Websites',
     description:
-      'Professional websites that establish credibility and turn visitors into enquiries, bookings and customers.',
-    points: ['Multi-page structure', 'Contact & WhatsApp', 'Basic SEO'],
+      'Sites that establish credibility and turn visitors into enquiries, bookings and paying customers.',
+    points: ['5–8 pages', 'Copy structure', 'SEO foundation'],
   },
   {
     id: 'landing-pages',
     icon: 'landing',
     title: 'Landing Pages',
     description:
-      'Focused pages designed around one goal — launching a product, promoting an offer or generating leads.',
-    points: ['Single clear goal', 'Fast to ship', 'Conversion focused'],
+      'Focused pages built around one goal — launching a product, promoting an offer or generating leads from paid traffic.',
+    points: ['One clear goal', 'Fast to ship', 'Conversion focused'],
+  },
+  {
+    id: 'web-apps',
+    icon: 'frontend',
+    title: 'Web Apps & Dashboards',
+    description:
+      'Booking systems, customer portals and admin dashboards with logins, a real database and M-Pesa payments built in.',
+    points: ['Auth & roles', 'M-Pesa & SMS', 'Admin dashboard'],
   },
   {
     id: 'website-redesigns',
     icon: 'redesign',
-    title: 'Website Redesigns',
+    title: 'Redesigns & Rescues',
     description:
-      'Modernize an outdated website with better design, responsiveness, performance and user experience.',
-    points: ['New visual system', 'Mobile cleanup', 'Speed improvements'],
-  },
-  {
-    id: 'frontend-development',
-    icon: 'frontend',
-    title: 'Frontend Development',
-    description:
-      'Responsive React and TypeScript interfaces built from designs, ideas or existing products.',
-    points: ['React & TypeScript', 'Design to code', 'Maintainable components'],
+      'Take an outdated or broken site and make it fast, mobile-friendly and credible again — without losing what already ranks.',
+    points: ['New visual system', 'Speed fixes', 'SEO preserved'],
   },
 ]
